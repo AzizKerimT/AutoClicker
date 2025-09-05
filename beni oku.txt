@@ -1,0 +1,1 @@
+programı çalıştıra bilmek için dist klasöründeki exe dosyasını açmamız yeterlidir.
